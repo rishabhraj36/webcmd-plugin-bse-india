@@ -1,0 +1,9 @@
+{
+  "name": "webcmd-plugin-bse-india",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "BSE India market commands for Webcmd",
+  "peerDependencies": {
+    "@agentrhq/webcmd": ">=0.2.0"
+  }
+}
